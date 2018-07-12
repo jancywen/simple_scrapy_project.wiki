@@ -78,3 +78,5 @@ Scrapy终端根据下载的页面会自动创建一些方便使用的对象
     view(response)
 
 `Ctrl-D`(Windows下`Ctrl-Z`)退出爬虫
+
+参考代码：[shell_sample_spider.py](https://github.com/jancywen/simple_scrapy_project/blob/master/simple_scrapy_project/spiders/shell_sample_spider.py)
