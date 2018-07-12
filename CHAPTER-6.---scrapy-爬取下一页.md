@@ -6,3 +6,5 @@
     if next_page is not None:
         next_page = response.urljoin(next_page)
         yield scrapy.Request(next_page, callback=self.parse)
+
+参考代码：[nextPageSpider.py](https://github.com/jancywen/simple_scrapy_project/blob/master/simple_scrapy_project/spiders/nextPageSpider.py)
